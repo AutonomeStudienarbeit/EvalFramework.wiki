@@ -2,7 +2,7 @@
 * [Datasets]() <br>
   * [GTSRB]() <br>
 * [Models]()
-  * [Yolo](https://colab.research.google.com/drive/1eJOH3yERi1DPvlori5W98ph4NUcUwWxJ#scrollTo=cTYRsEA0IbDv)
+  * [Yolo](https://colab.research.google.com/drive/1eJOH3yERi1DPvlori5W98ph4NUcUwWxJ?usp=sharing)
   * [Vision Transfomer]()
   * [Faster RCNN]()
   * [Fast RCNN]()
